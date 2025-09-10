@@ -1,0 +1,49 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Galleta",
+      "precio": 20.0,
+      "stock": 10,
+      "categoria": "Galleta"
+    },
+    {
+      "id": 2,
+      "nombre": "caramelos",
+      "precio": 20.0,
+      "stock": 10,
+      "categoria": "Golosinas"
+    },
+    {
+      "id": 3,
+      "nombre": "Coca Kola",
+      "precio": 4.5,
+      "stock": 20,
+      "categoria": "Gaseosas"
+    },
+    {
+      "id": 4,
+      "nombre": "Arroz",
+      "precio": 10.0,
+      "stock": 20,
+      "categoria": "Menestras"
+    },
+    {
+      "id": 5,
+      "nombre": "Lentejas",
+      "precio": 2.0,
+      "stock": 10,
+      "categoria": "Menestras"
+    },
+    {
+      "id": 6,
+      "nombre": "Legia",
+      "precio": 5.0,
+      "stock": 10,
+      "categoria": "Limpieza"
+    }
+  ],
+  "ventas": [],
+  "ultimo_id_producto": 6,
+  "ultimo_id_venta": 0
+}
